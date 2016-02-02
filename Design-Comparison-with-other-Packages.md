@@ -29,3 +29,9 @@ crosstab(plotnames, speciesnames, freqdata, type="mean")
 ```
 
 `distance()` function with a wide variety of distances, however function help precises "[distance()] is not an efficient choice for use with large matrices."
+
+### `vegetarian`
+
+Package to compute diversity metrics on species.
+
+Uses matrix where **rows =** sites and **columns =** species.
