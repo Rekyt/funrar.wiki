@@ -39,3 +39,7 @@ Uses matrix where **rows =** sites and **columns =** species.
 ### `FD`
 
 In `fdisp()` functions **rows =** sites and **columns =** species.
+
+### `netassoc`
+
+In `make_netassoc_network()` function, **rows =** species, and **columns =** sites.
