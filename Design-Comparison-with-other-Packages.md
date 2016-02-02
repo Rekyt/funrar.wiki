@@ -35,3 +35,7 @@ crosstab(plotnames, speciesnames, freqdata, type="mean")
 Package to compute diversity metrics on species.
 
 Uses matrix where **rows =** sites and **columns =** species.
+
+### `FD`
+
+In `fdisp()` functions **rows =** sites and **columns =** species.
