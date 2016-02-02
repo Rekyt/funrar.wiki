@@ -7,3 +7,23 @@ Several other packages have to deal with presence/absence data and have made dif
 Package vegan for **veg**etation **an**alysisis widely used in Community Ecology.
 
 Functions implement a `parallel` argument to be able to use parallel processing. (see [their vignette](https://cran.r-project.org/web/packages/vegan/vignettes/decision-vegan.pdf)), it uses package `parallel` which uses `multicore` and `snow`.
+
+### `ecodist`
+
+It is a package to compute ecological relevant distances on relevés data.
+
+Its function `crosstab()` let you transform a field table to a matrix (from function example):
+
+```r
+library(ecodist)
+
+plotnames <- sort(rep(1:5, 6))
+speciesnames <- rep(c("A", "B", "C"), 10)
+freqdata <- runif(30)
+
+# number of samples of each species and plot
+crosstab(plotnames, speciesnames)
+
+# mean frequency by species and plot
+crosstab(plotnames, speciesnames, freqdata, type="mean")
+```
