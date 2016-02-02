@@ -27,3 +27,5 @@ crosstab(plotnames, speciesnames)
 # mean frequency by species and plot
 crosstab(plotnames, speciesnames, freqdata, type="mean")
 ```
+
+`distance()` function with a wide variety of distances, however function help precises "[distance()] is not an efficient choice for use with large matrices."
